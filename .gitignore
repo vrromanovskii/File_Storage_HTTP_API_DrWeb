@@ -1,0 +1,22 @@
+# Виртуальное окружение
+venv/
+.venv/
+
+# Переменные окружения
+.env
+
+# Файлы хранилища
+store/
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.tar
